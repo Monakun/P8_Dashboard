@@ -1,1 +1,0 @@
-Place your avatar_male.png here (110x110 or similar).
