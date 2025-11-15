@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Time Tracking Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="dashboard">
+    <!-- Ліва картка з профілем і перемикачами -->
+    <section class="profile-card">
+      <div class="profile-card__top">
+        <img
+          src="assets/images/avatar_male.jpg"
+          alt="User photo"
+          class="profile-card__avatar"
+        />
+        <div class="profile-card__info">
+          <p class="profile-card__report-for">Report for</p>
+          <h1 class="profile-card__name">Nikita Kalchuk</h1>
+        </div>
+      </div>
+      <div class="profile-card__bottom">
+        <button class="time-btn active" data-timeframe="daily">Daily</button>
+        <button class="time-btn" data-timeframe="weekly">Weekly</button>
+      </div>
+    </section>
+
+    <!-- Праворуч – сітка з картками активностей -->
+    <section class="cards-grid" id="cards-container">
+      <!-- Картки будуть додані JS-ом -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
